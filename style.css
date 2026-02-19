@@ -1,0 +1,142 @@
+/* RESET */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+.body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #e2e9f2, #f5f9ff);
+  color: #333;
+}
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 100px;
+  background: rgb(54, 54, 237);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 30px;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  color: white;
+  gap: 60px;
+  justify-content: center;
+  position: relative;
+
+}
+
+.nav-links {
+  cursor: pointer;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+/* BUTTONS */
+.btn-outline {
+  padding: 8px 16px;
+  border: 1px solid #2563eb;
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+  position: relative;
+}
+
+.btn-primary {
+  padding: 8px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+}
+
+/* LEFT */
+.hero-left {
+  max-width: 500px;
+  padding: 40px;
+}
+
+.badge {
+  display: inline-block;
+  background: #e0edff;
+  color: #336ff0;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.hero-left h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: #2563eb;
+}
+
+.hero-left p {
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.hero-butons {
+  display: flex;
+  gap: 15px;
+}
+
+/* CARD */
+.hero-right .card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 30px;
+  box-shadow: 10px 30px rgba(red, green, blue, alpha);
+
+}
+
+.small-text {
+  font-size: 13px;
+  color: grey;
+  margin-bottom: 20px;
+  padding: 50px;
+}
+
+.task-list {
+  list-style: none;
+}
+
+.task-list li {
+  padding: 0cap10px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
